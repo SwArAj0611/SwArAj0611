@@ -12,15 +12,17 @@
 
 </div>
 
-## Engineering profile
+## About me
 
-I build software that turns business requirements into practical, maintainable applications. My professional experience spans backend integrations, authentication workflows, e-commerce and data processing. I am now building on that foundation with **Java, Spring Boot, React and .NET**.
+I'm Swaraj Lade, a Software Developer and B.Tech Computer Science graduate with 2+ years of combined professional and internship experience. I build business applications, REST APIs, authentication workflows and e-commerce integrations. My professional foundation is in PHP and WordPress, and I am expanding into **Java, Spring Boot, React and .NET**.
 
 | Backend engineering | Business applications | Integration & automation |
 | :--- | :--- | :--- |
 | REST APIs, authentication, SQL | POS, billing, dashboards | WooCommerce, CRM, backups |
 
-**Open to:** Software Developer · Backend Developer · Full-Stack Developer roles.
+**Open to:** Software Developer · Junior Java Developer · Backend Developer · Full-Stack Developer roles.
+
+[Projects](#featured-projects) · [Skills](#technology-stack) · [Experience](#professional-development-experience) · [Activity](#github-analytics)
 
 ## Featured projects
 
@@ -84,7 +86,7 @@ A PHP web development project built on the Laravel framework.
 
 <div align="center">
 
-**Languages & web fundamentals**
+**Programming languages & web fundamentals**
 
 <img src="https://skillicons.dev/icons?i=java,js,php,py,cs,html,css&theme=dark" alt="Java, JavaScript, PHP, Python, C sharp, HTML, CSS" />
 
@@ -97,6 +99,10 @@ A PHP web development project built on the Laravel framework.
 <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,postman&theme=dark" alt="MySQL, PostgreSQL, Git, GitHub, VS Code, Postman" />
 
 </div>
+
+**Additional skills:** REST APIs · WooCommerce · JWT authentication · SQL · AJAX · jQuery · API integration · Git version control.
+
+**Currently developing:** Java, Spring Boot, C# and ASP.NET Core.
 
 ## Professional development experience
 
@@ -111,17 +117,17 @@ Selected work from my professional experience, separate from my public repositor
 | SEO Performance Dashboard | PageSpeed API integration and reporting |
 | Moving Estimator | Multi-step forms, OTP verification and CRM integration |
 
-## Current focus
+## Education & current focus
+
+**B.Tech — Computer Science & Engineering (2024)**
+
+**Diploma — Computer Science & Engineering (2021)**
 
 - **Backend:** Java, Spring Boot, REST API design and ASP.NET Core
 - **Frontend:** React, reusable components and modern application architecture
 - **Engineering:** SQL, data structures, algorithms and clean code
 
 ## GitHub analytics
-
-<div align="center">
-<img alt="Animated coding activity illustration" width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:075985&amp;height=55&amp;text=BUILD%20%2F%20LEARN%20%2F%20IMPROVE&amp;fontSize=20&amp;fontColor=FFFFFF&amp;animation=fadeIn" />
-</div>
 
 <div align="center">
 
@@ -140,7 +146,16 @@ Selected work from my professional experience, separate from my public repositor
 
 *Language statistics reflect public repository code, not proficiency.*
 
-[View all repositories](https://github.com/SwArAj0611?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/swaraj-lade-947b5a310)
+</div>
+
+## Connect with me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swaraj-lade-947b5a310)
+[![GitHub](https://img.shields.io/badge/Explore_my_repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SwArAj0611?tab=repositories)
+
+Open to collaborating on full-stack applications, backend APIs and business automation projects.
 
 </div>
 
