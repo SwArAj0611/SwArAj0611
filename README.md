@@ -1,7 +1,7 @@
 <div align="center">
-<img width="100%" alt="Swaraj Lade — Software Developer" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,50:142B52,100:075985&amp;height=135&amp;section=header&amp;text=Swaraj%20Lade&amp;fontSize=46&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;desc=SOFTWARE%20DEVELOPER%20%2F%20FULL-STACK%20ENGINEERING&amp;descAlignY=75&amp;descSize=15" />
+<img width="100%" alt="Swaraj Lade — Software Developer" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,50:142B52,100:075985&amp;height=135&amp;section=header&amp;text=Swaraj%20Lade&amp;fontSize=46&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;desc=SOFTWARE%20DEVELOPER%20%2F%20FULL-STACK%20ENGINEERING&amp;descAlignY=75&amp;descSize=15&amp;animation=fadeIn" />
 
-<img alt="Backend APIs, business automation, full-stack applications" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=16&amp;pause=1800&amp;color=388BFD&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=34&amp;lines=Backend+APIs+%26+Business+Automation;Full-Stack+Application+Development;Java+%7C+React+%7C+Spring+Boot+%7C+.NET" />
+<img alt="Backend APIs, business automation, full-stack applications" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=16&amp;pause=1200&amp;color=388BFD&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=34&amp;lines=Backend+APIs+%26+Business+Automation;Full-Stack+Application+Development;Java+%7C+React+%7C+Spring+Boot+%7C+.NET;Always+Learning.+Always+Building." />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swaraj-lade-947b5a310)
 [![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/SwArAj0611/swarajportfolio)
@@ -120,6 +120,10 @@ Selected work from my professional experience, separate from my public repositor
 ## GitHub analytics
 
 <div align="center">
+<img alt="Animated coding activity illustration" width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:075985&amp;height=55&amp;text=BUILD%20%2F%20LEARN%20%2F%20IMPROVE&amp;fontSize=20&amp;fontColor=FFFFFF&amp;animation=fadeIn" />
+</div>
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SwArAj0611&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" />
@@ -138,4 +142,8 @@ Selected work from my professional experience, separate from my public repositor
 
 [View all repositories](https://github.com/SwArAj0611?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/swaraj-lade-947b5a310)
 
+</div>
+
+<div align="center">
+<img width="100%" alt="Thanks for visiting" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,100:075985&amp;height=90&amp;section=footer&amp;text=Thanks%20for%20visiting&amp;fontSize=18&amp;fontColor=FFFFFF&amp;fontAlignY=75&amp;animation=fadeIn" />
 </div>
