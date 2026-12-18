@@ -1,71 +1,129 @@
-# Hi, I'm Swaraj Lade 👋
+<div align="center">
 
-**Software Developer | Java & React | WordPress | Exploring .NET**
+<img width="100%" alt="Swaraj Lade — Software Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=210&section=header&text=Swaraj%20Lade&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20Development&descAlignY=60&descSize=17" />
 
-I'm a Computer Science and Engineering graduate with over two years of combined professional and internship experience in web development. I enjoy building practical applications, developing REST APIs, solving technical problems, and learning modern full-stack technologies.
+### Building practical software. Learning continuously.
 
-## 🚀 About me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swaraj-lade-947b5a310)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Source_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SwArAj0611/swarajportfolio)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SwArAj0611)
 
-- Experienced in custom WordPress plugins, WooCommerce integrations and backend development.
-- Currently strengthening my Java, Spring Boot, React and .NET skills.
-- Interested in full-stack development, scalable APIs and clean code.
-- Open to software developer and full-stack developer opportunities.
-- Based in Maharashtra, India.
+![Open to work](https://img.shields.io/badge/Open_to-Software_Developer_Opportunities-16803C?style=flat-square)
 
-## 🛠️ Tech stack
+</div>
 
-**Languages**
+## About me
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
+I'm a Computer Science and Engineering graduate with **2+ years of combined professional and internship experience** in web development. My background includes custom plugins, REST APIs, e-commerce integrations and business automation.
+
+I'm expanding my expertise into **Java, Spring Boot, React and .NET**, with a focus on maintainable full-stack applications and reliable backend systems.
+
+| Experience | Education | Location |
+| :--- | :--- | :--- |
+| 2+ years combined | B.Tech CSE · 2024 | Maharashtra, India |
+
+## Technical toolkit
+
+<div align="center">
+
+**Languages & web fundamentals**
+
+<img src="https://skillicons.dev/icons?i=java,js,php,py,cs,html,css&theme=dark" alt="Java, JavaScript, PHP, Python, C sharp, HTML, CSS" />
 
 **Frameworks & platforms**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,spring,dotnet,laravel,fastapi,wordpress&theme=dark" alt="React, Spring, .NET, Laravel, FastAPI, WordPress" />
 
-**Tools & databases**
+**Databases & development tools**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,postman&theme=dark" alt="MySQL, PostgreSQL, Git, GitHub, VS Code, Postman" />
 
-## 💼 Selected development experience
+</div>
 
-| Project | Highlights |
-| --- | --- |
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 · Chicken & Egg Billing System
+
+A bilingual retail billing and shop management application.
+
+- Counter POS and cash collection
+- Role-based access and customer pricing
+- Bulk discounts, configurable taxes and invoice reports
+
+`React` · `Python` · `PostgreSQL`
+
+[![View repository](https://img.shields.io/badge/View_Repository-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/SwArAj0611/Egg-Farm)
+
+</td>
+<td width="50%" valign="top">
+
+### 02 · School Management System
+
+A React-based school management project using Vite for frontend development.
+
+`React` · `Vite`
+
+[![View repository](https://img.shields.io/badge/View_Repository-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/SwArAj0611/School-Management-System)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 · Developer Portfolio
+
+A personal portfolio presenting my professional background, skills and experience, built with core web technologies.
+
+`HTML` · `CSS` · `JavaScript`
+
+[![View repository](https://img.shields.io/badge/View_Repository-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/SwArAj0611/swarajportfolio)
+
+</td>
+<td width="50%" valign="top">
+
+### 04 · Laravel Web Application
+
+A PHP web development project built on the Laravel framework.
+
+`PHP` · `Laravel`
+
+[![View repository](https://img.shields.io/badge/View_Repository-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/SwArAj0611/harry-laravel-site)
+
+</td>
+</tr>
+</table>
+
+## Professional development experience
+
+Selected work from my professional experience, separate from my public repositories.
+
+| Project | Engineering contributions |
+| :--- | :--- |
 | Backup & Restore Plugin | Chunked database backups, compression and resumable processing |
-| Plugin Licensing Platform | License authentication and plugin update distribution |
-| WooCommerce Integration | REST API endpoints and order synchronization |
+| Plugin Licensing Platform | License authentication and software update distribution |
+| WooCommerce Integration | REST endpoints and order synchronization |
 | Real Estate Platform | Authentication, role-based workflows and dashboard customization |
 | SEO Performance Dashboard | PageSpeed API integration and reporting |
+| Moving Estimator | Multi-step forms, OTP verification and CRM integration |
 
-## 📚 Currently learning
+## Current focus
 
-- Java and Spring Boot REST API development
-- React and modern frontend architecture
-- C# and ASP.NET Core
-- Data structures, algorithms and system design fundamentals
+- **Backend:** Java, Spring Boot, REST API design and ASP.NET Core
+- **Frontend:** React, reusable components and modern application architecture
+- **Engineering:** SQL, data structures, algorithms and clean code
 
-## 🎓 Education
+## GitHub activity
 
-**B.Tech — Computer Science and Engineering (2024)**
+<div align="center">
 
-## 📊 GitHub activity
+[![Contribution streak](https://streak-stats.demolab.com?user=SwArAj0611&theme=github-dark-blue&hide_border=true)](https://github.com/SwArAj0611)
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=SwArAj0611&theme=github-dark&hide_border=true)](https://github.com/SwArAj0611)
+[View all repositories](https://github.com/SwArAj0611?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/swaraj-lade-947b5a310)
 
-## 🤝 Connect with me
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=100&section=footer" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-SwArAj0611-181717?style=for-the-badge&logo=github)](https://github.com/SwArAj0611)
-
----
-
-*Always learning, building and improving.*
+</div>
