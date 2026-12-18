@@ -14,6 +14,10 @@
 
 ## Engineering profile
 
+<img width="100%" alt="ENGINEERING PROFILE" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:075985&amp;height=48&amp;text=ENGINEERING%20PROFILE&amp;fontSize=19&amp;fontColor=FFFFFF&amp;animation=fadeIn" />
+
+<p align="center"><img alt="Backend APIs · Business applications · Integration and automation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=14&amp;duration=2600&amp;pause=1300&amp;color=388BFD&amp;center=true&amp;vCenter=true&amp;width=420&amp;height=30&amp;lines=Backend%20APIs;Business%20applications;Integration%20and%20automation" /></p>
+
 I build software that turns business requirements into practical, maintainable applications. My professional experience spans backend integrations, authentication workflows, e-commerce and data processing. I am now building on that foundation with **Java, Spring Boot, React and .NET**.
 
 | Backend engineering | Business applications | Integration & automation |
@@ -23,6 +27,10 @@ I build software that turns business requirements into practical, maintainable a
 **Open to:** Software Developer · Backend Developer · Full-Stack Developer roles.
 
 ## Featured projects
+
+<img width="100%" alt="FEATURED PROJECTS" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:075985&amp;height=48&amp;text=FEATURED%20PROJECTS&amp;fontSize=19&amp;fontColor=FFFFFF&amp;animation=fadeIn" />
+
+<p align="center"><img alt="Build. Solve. Deliver. · Explore my public repositories" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=14&amp;duration=2600&amp;pause=1300&amp;color=388BFD&amp;center=true&amp;vCenter=true&amp;width=420&amp;height=30&amp;lines=Build.%20Solve.%20Deliver.;Explore%20my%20public%20repositories" /></p>
 
 <table>
 <tr>
@@ -82,6 +90,10 @@ A PHP web development project built on the Laravel framework.
 
 ## Technology stack
 
+<img width="100%" alt="TECHNOLOGY STACK" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:075985&amp;height=48&amp;text=TECHNOLOGY%20STACK&amp;fontSize=19&amp;fontColor=FFFFFF&amp;animation=fadeIn" />
+
+<p align="center"><img alt="Languages · Frameworks · Databases and tools" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=14&amp;duration=2600&amp;pause=1300&amp;color=388BFD&amp;center=true&amp;vCenter=true&amp;width=420&amp;height=30&amp;lines=Languages;Frameworks;Databases%20and%20tools" /></p>
+
 <div align="center">
 
 **Languages & web fundamentals**
@@ -100,6 +112,10 @@ A PHP web development project built on the Laravel framework.
 
 ## Professional development experience
 
+<img width="100%" alt="PROFESSIONAL EXPERIENCE" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:075985&amp;height=48&amp;text=PROFESSIONAL%20EXPERIENCE&amp;fontSize=19&amp;fontColor=FFFFFF&amp;animation=fadeIn" />
+
+<p align="center"><img alt="Custom plugins · REST APIs · Business automation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=14&amp;duration=2600&amp;pause=1300&amp;color=388BFD&amp;center=true&amp;vCenter=true&amp;width=420&amp;height=30&amp;lines=Custom%20plugins;REST%20APIs;Business%20automation" /></p>
+
 Selected work from my professional experience, separate from my public repositories.
 
 | Project | Engineering contributions |
@@ -113,15 +129,19 @@ Selected work from my professional experience, separate from my public repositor
 
 ## Current focus
 
+<img width="100%" alt="CURRENT FOCUS" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:075985&amp;height=48&amp;text=CURRENT%20FOCUS&amp;fontSize=19&amp;fontColor=FFFFFF&amp;animation=fadeIn" />
+
+<p align="center"><img alt="Java and Spring Boot · React and .NET · Clean code and algorithms" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=14&amp;duration=2600&amp;pause=1300&amp;color=388BFD&amp;center=true&amp;vCenter=true&amp;width=420&amp;height=30&amp;lines=Java%20and%20Spring%20Boot;React%20and%20.NET;Clean%20code%20and%20algorithms" /></p>
+
 - **Backend:** Java, Spring Boot, REST API design and ASP.NET Core
 - **Frontend:** React, reusable components and modern application architecture
 - **Engineering:** SQL, data structures, algorithms and clean code
 
 ## GitHub analytics
 
-<div align="center">
-<img alt="Animated coding activity illustration" width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:075985&amp;height=55&amp;text=BUILD%20%2F%20LEARN%20%2F%20IMPROVE&amp;fontSize=20&amp;fontColor=FFFFFF&amp;animation=fadeIn" />
-</div>
+<img width="100%" alt="GITHUB ANALYTICS" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:075985&amp;height=48&amp;text=GITHUB%20ANALYTICS&amp;fontSize=19&amp;fontColor=FFFFFF&amp;animation=fadeIn" />
+
+<p align="center"><img alt="Code. Commit. Improve. · Track my development journey" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=14&amp;duration=2600&amp;pause=1300&amp;color=388BFD&amp;center=true&amp;vCenter=true&amp;width=420&amp;height=30&amp;lines=Code.%20Commit.%20Improve.;Track%20my%20development%20journey" /></p>
 
 <div align="center">
 
