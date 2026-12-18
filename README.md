@@ -1,44 +1,16 @@
 <div align="center">
+<img width="100%" alt="Swaraj Lade — Software Developer" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0D1117,100:1746A2&amp;height=125&amp;section=header&amp;text=Swaraj%20Lade&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=Software%20Developer%20%7C%20Full-Stack%20Development&amp;descAlignY=73&amp;descSize=17" />
 
-<img width="100%" alt="Swaraj Lade — Software Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=210&section=header&text=Swaraj%20Lade&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20Development&descAlignY=60&descSize=17" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swaraj-lade-947b5a310)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/SwArAj0611/swarajportfolio)
+[![Repositories](https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SwArAj0611?tab=repositories)
+![Open to work](https://img.shields.io/badge/Open_to_Work-16803C?style=flat-square)
 
-### Building practical software. Learning continuously.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/swaraj-lade-947b5a310)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Source_Code-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SwArAj0611/swarajportfolio)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SwArAj0611)
-
-![Open to work](https://img.shields.io/badge/Open_to-Software_Developer_Opportunities-16803C?style=flat-square)
+**2+ years of combined experience · B.Tech CSE · India**
 
 </div>
 
-## About me
-
-I'm a Computer Science and Engineering graduate with **2+ years of combined professional and internship experience** in web development. My background includes custom plugins, REST APIs, e-commerce integrations and business automation.
-
-I'm expanding my expertise into **Java, Spring Boot, React and .NET**, with a focus on maintainable full-stack applications and reliable backend systems.
-
-| Experience | Education | Location |
-| :--- | :--- | :--- |
-| 2+ years combined | B.Tech CSE · 2024 | Maharashtra, India |
-
-## Technical toolkit
-
-<div align="center">
-
-**Languages & web fundamentals**
-
-<img src="https://skillicons.dev/icons?i=java,js,php,py,cs,html,css&theme=dark" alt="Java, JavaScript, PHP, Python, C sharp, HTML, CSS" />
-
-**Frameworks & platforms**
-
-<img src="https://skillicons.dev/icons?i=react,spring,dotnet,laravel,fastapi,wordpress&theme=dark" alt="React, Spring, .NET, Laravel, FastAPI, WordPress" />
-
-**Databases & development tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,postman&theme=dark" alt="MySQL, PostgreSQL, Git, GitHub, VS Code, Postman" />
-
-</div>
+Software developer with experience building REST APIs, custom WordPress plugins, e-commerce integrations and business automation. Currently expanding my full-stack expertise with **Java, Spring Boot, React and .NET**.
 
 ## Featured projects
 
@@ -97,6 +69,24 @@ A PHP web development project built on the Laravel framework.
 </tr>
 </table>
 
+## Technical toolkit
+
+<div align="center">
+
+**Languages & web fundamentals**
+
+<img src="https://skillicons.dev/icons?i=java,js,php,py,cs,html,css&theme=dark" alt="Java, JavaScript, PHP, Python, C sharp, HTML, CSS" />
+
+**Frameworks & platforms**
+
+<img src="https://skillicons.dev/icons?i=react,spring,dotnet,laravel,fastapi,wordpress&theme=dark" alt="React, Spring, .NET, Laravel, FastAPI, WordPress" />
+
+**Databases & development tools**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,postman&theme=dark" alt="MySQL, PostgreSQL, Git, GitHub, VS Code, Postman" />
+
+</div>
+
 ## Professional development experience
 
 Selected work from my professional experience, separate from my public repositories.
@@ -123,7 +113,5 @@ Selected work from my professional experience, separate from my public repositor
 [![Contribution streak](https://streak-stats.demolab.com?user=SwArAj0611&theme=github-dark-blue&hide_border=true)](https://github.com/SwArAj0611)
 
 [View all repositories](https://github.com/SwArAj0611?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/swaraj-lade-947b5a310)
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=100&section=footer" />
 
 </div>
